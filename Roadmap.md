@@ -4,7 +4,7 @@
 | Version | Change | Status |
 | ------- | ------ | ------ |
 | 0.2.0 | Cab functions | Released |
-| 0.3.0 | Turnouts | Planned |
+| 0.3.0 | Turnouts | In Development |
 
 
 Feature you want not listed here? Tell us! Simply create a GitHub issue telling us what you want and we will endeavor to make it happen!
